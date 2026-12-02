@@ -1,0 +1,217 @@
+class,graph,processors,cr,delay,cl_groups,jenks_min_groups,jenks_penalty_groups,cl_leaders,jenks_min_leaders,jenks_penalty_leaders,cl_vs_min_same_leaders,cl_vs_pen_same_leaders
+triangular,triadag10_0,4,0.2,2,4,4,5,edfbase,edfbase,edfbase,True,True
+triangular,triadag10_0,4,0.2,7,4,4,5,edfbase,edfbase,edfbase,True,True
+triangular,triadag10_0,4,0.4,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag10_0,4,0.4,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag10_0,4,0.6,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag10_0,4,0.6,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag10_0,4,0.8,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag10_0,4,0.8,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag10_0,8,0.2,2,3,3,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag10_0,8,0.2,7,3,3,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag10_0,8,0.4,2,2,2,2,eft; misf,eft; misf,eft; misf,True,True
+triangular,triadag10_0,8,0.4,7,2,2,2,eft; misf,eft; misf,eft; misf,True,True
+triangular,triadag10_0,8,0.6,2,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edff_misf; edffollow; misf,True,False
+triangular,triadag10_0,8,0.6,7,2,2,2,eft,eft; misf,eft; misf,False,False
+triangular,triadag10_0,8,0.8,2,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edff_misf; edffollow; misf,True,False
+triangular,triadag10_0,8,0.8,7,2,2,2,eft,eft; misf,eft; misf,False,False
+triangular,triadag10_0,16,0.2,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+triangular,triadag10_0,16,0.2,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+triangular,triadag10_0,16,0.4,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+triangular,triadag10_0,16,0.4,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,True,True
+triangular,triadag10_0,16,0.6,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+triangular,triadag10_0,16,0.6,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+triangular,triadag10_0,16,0.8,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+triangular,triadag10_0,16,0.8,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+triangular,triadag20_0,4,0.2,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,4,0.2,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,4,0.4,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,4,0.4,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,4,0.6,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,4,0.6,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,4,0.8,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,4,0.8,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,8,0.2,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,8,0.2,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,8,0.4,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,8,0.4,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,8,0.6,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,8,0.6,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,8,0.8,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,8,0.8,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,16,0.2,2,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,16,0.2,7,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,16,0.4,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,16,0.4,7,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag20_0,16,0.6,2,4,4,4,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,True,True
+triangular,triadag20_0,16,0.6,7,4,4,4,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,True,True
+triangular,triadag20_0,16,0.8,2,4,4,4,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,True,True
+triangular,triadag20_0,16,0.8,7,4,4,4,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,True,True
+triangular,triadag30_0,4,0.2,2,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,4,0.2,7,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,4,0.4,2,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,4,0.4,7,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,4,0.6,2,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,4,0.6,7,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,4,0.8,2,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,4,0.8,7,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,8,0.2,2,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,8,0.2,7,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,8,0.4,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,8,0.4,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,8,0.6,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,8,0.6,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,8,0.8,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,8,0.8,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,16,0.2,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,16,0.2,7,3,3,3,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,16,0.4,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,16,0.4,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,16,0.6,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,16,0.6,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,16,0.8,2,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+triangular,triadag30_0,16,0.8,7,4,4,4,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+layered,dagA0,4,0.2,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagA0,4,0.2,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagA0,4,0.4,2,2,2,2,edfb_misf; edfbase; eft; est; misf,edfb_misf; edfbase; eft; est; misf,edfb_misf; edfbase; eft; est; misf,True,True
+layered,dagA0,4,0.4,7,2,2,2,edfb_misf; edfbase; eft; est; misf,edfb_misf; edfbase; eft; est; misf,edfb_misf; edfbase; eft; est; misf,True,True
+layered,dagA0,4,0.6,2,5,5,5,edfb_misf; est,edfb_misf; est,edfb_misf; est,True,True
+layered,dagA0,4,0.6,7,3,3,3,edfb_misf; est; misf,edfb_misf; est; misf,edfb_misf; est; misf,True,True
+layered,dagA0,4,0.8,2,5,5,5,edfb_misf; est,edfb_misf; est,edfb_misf; est,True,True
+layered,dagA0,4,0.8,7,3,3,3,edfb_misf; est; misf,edfb_misf; est; misf,edfb_misf; est; misf,True,True
+layered,dagA0,8,0.2,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagA0,8,0.2,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagA0,8,0.4,2,4,4,4,edfbase,edfbase,edfbase,True,True
+layered,dagA0,8,0.4,7,3,3,3,edfbase; eft; est,edfbase; eft; est,edfbase; eft; est,True,True
+layered,dagA0,8,0.6,2,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est,True,False
+layered,dagA0,8,0.6,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+layered,dagA0,8,0.8,2,3,3,4,edff_misf,edff_misf,edff_misf,True,True
+layered,dagA0,8,0.8,7,4,4,4,edff_misf,edff_misf,edff_misf,True,True
+layered,dagA0,16,0.2,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagA0,16,0.2,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagA0,16,0.4,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagA0,16,0.4,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagA0,16,0.6,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagA0,16,0.6,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagA0,16,0.8,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+layered,dagA0,16,0.8,7,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,False
+layered,dagJ12,4,0.2,2,3,3,3,misf,misf,misf,True,True
+layered,dagJ12,4,0.2,7,3,3,4,misf,misf,misf,True,True
+layered,dagJ12,4,0.4,2,3,3,3,misf,misf,misf,True,True
+layered,dagJ12,4,0.4,7,2,2,3,edff_misf; edffollow; misf,edff_misf; edffollow; misf,misf,True,False
+layered,dagJ12,4,0.6,2,3,3,3,misf,misf,misf,True,True
+layered,dagJ12,4,0.6,7,2,2,3,edff_misf; edffollow; misf,edff_misf; edffollow; misf,misf,True,False
+layered,dagJ12,4,0.8,2,3,3,3,misf,misf,misf,True,True
+layered,dagJ12,4,0.8,7,2,2,3,edff_misf; edffollow; misf,edff_misf; edffollow; misf,misf,True,False
+layered,dagJ12,8,0.2,2,3,3,3,misf,misf,misf,True,True
+layered,dagJ12,8,0.2,7,3,3,3,misf,misf,misf,True,True
+layered,dagJ12,8,0.4,2,3,3,3,edfb_misf; edff_misf; edffollow,edfb_misf; edff_misf; edffollow,edfb_misf; edff_misf; edffollow,True,True
+layered,dagJ12,8,0.4,7,4,4,4,edfb_misf; edff_misf; edffollow,edfb_misf; edff_misf; edffollow,edfb_misf; edff_misf; edffollow,True,True
+layered,dagJ12,8,0.6,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+layered,dagJ12,8,0.6,7,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft,True,False
+layered,dagJ12,8,0.8,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+layered,dagJ12,8,0.8,7,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft,True,False
+layered,dagJ12,16,0.2,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagJ12,16,0.2,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+layered,dagJ12,16,0.4,2,2,2,2,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+layered,dagJ12,16,0.4,7,2,2,2,edff_misf; edffollow,edff_misf; edffollow,edff_misf; edffollow,True,True
+layered,dagJ12,16,0.6,2,3,3,3,edfb_misf; edfbase,edfb_misf; edfbase,edfb_misf; edfbase,True,True
+layered,dagJ12,16,0.6,7,3,2,3,edfb_misf; edfbase; edff_misf; edffollow,edfb_misf; edfbase; edff_misf; edffollow; eft,edfb_misf; edfbase; edff_misf; edffollow,False,True
+layered,dagJ12,16,0.8,2,3,3,3,edfb_misf; edfbase,edfb_misf; edfbase,edfb_misf; edfbase,True,True
+layered,dagJ12,16,0.8,7,3,2,3,edfb_misf; edfbase; edff_misf; edffollow,edfb_misf; edfbase; edff_misf; edffollow; eft,edfb_misf; edfbase; edff_misf; edffollow,False,True
+layered,dagR13,4,0.2,2,2,2,3,edfb_misf; edfbase; eft; est; misf,edfb_misf; edfbase; eft; est; misf,edfb_misf,True,False
+layered,dagR13,4,0.2,7,2,2,3,misf,misf,misf,True,True
+layered,dagR13,4,0.4,2,2,2,3,edfb_misf; edfbase; eft; est; misf,edfb_misf; edfbase; eft; est; misf,edfb_misf,True,False
+layered,dagR13,4,0.4,7,2,2,3,misf,misf,misf,True,True
+layered,dagR13,4,0.6,2,2,2,3,edfb_misf; edfbase; eft; est; misf,edfb_misf; edfbase; eft; est; misf,edfb_misf,True,False
+layered,dagR13,4,0.6,7,2,2,3,misf,misf,misf,True,True
+layered,dagR13,4,0.8,2,2,2,3,edfb_misf; edfbase; eft; est; misf,edfb_misf; edfbase; eft; est; misf,edfb_misf,True,False
+layered,dagR13,4,0.8,7,2,2,3,misf,misf,misf,True,True
+layered,dagR13,8,0.2,2,2,2,2,edfbase; edff_misf; edffollow,edfbase; edff_misf; edffollow,edfbase; edff_misf; edffollow,True,True
+layered,dagR13,8,0.2,7,2,2,2,edfbase; edff_misf; edffollow; eft,edfbase; edff_misf; edffollow; eft,edfbase; edff_misf; edffollow; eft,True,True
+layered,dagR13,8,0.4,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,True,True
+layered,dagR13,8,0.4,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; est; misf,edfb_misf; edfbase; edff_misf; est; misf,False,False
+layered,dagR13,8,0.6,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,True,True
+layered,dagR13,8,0.6,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; est; misf,edfb_misf; edfbase; edff_misf; est; misf,False,False
+layered,dagR13,8,0.8,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,True,True
+layered,dagR13,8,0.8,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; est; misf,edfb_misf; edfbase; edff_misf; est; misf,False,False
+layered,dagR13,16,0.2,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; misf,edfb_misf; edfbase; edff_misf; edffollow; misf,edfb_misf; edfbase; edff_misf; edffollow; misf,True,True
+layered,dagR13,16,0.2,7,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; eft; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; misf,misf,True,False
+layered,dagR13,16,0.4,2,2,2,2,edfb_misf; edfbase; eft; est,edfb_misf; edfbase; eft; est,edfb_misf; edfbase; eft; est,True,True
+layered,dagR13,16,0.4,7,3,3,3,eft,eft,eft,True,True
+layered,dagR13,16,0.6,2,4,4,4,edfb_misf; edfbase; edff_misf,edfb_misf; edfbase; edff_misf,edfb_misf; edfbase; edff_misf,True,True
+layered,dagR13,16,0.6,7,3,3,3,edfb_misf; edfbase; edff_misf; est,edfb_misf; edfbase; edff_misf; est,edfb_misf; edfbase; edff_misf; est,True,True
+layered,dagR13,16,0.8,2,4,4,4,edfb_misf; edfbase; edff_misf,edfb_misf; edfbase; edff_misf,edfb_misf; edfbase; edff_misf,True,True
+layered,dagR13,16,0.8,7,3,3,3,edfb_misf; edfbase; edff_misf; est,edfb_misf; edfbase; edff_misf; est,edfb_misf; edfbase; edff_misf; est,True,True
+random,dag12,4,0.2,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag12,4,0.2,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag12,4,0.4,2,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edff_misf; est,True,False
+random,dag12,4,0.4,7,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edff_misf; est,True,False
+random,dag12,4,0.6,2,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edff_misf; est,True,False
+random,dag12,4,0.6,7,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edff_misf; est,True,False
+random,dag12,4,0.8,2,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edff_misf; est,True,False
+random,dag12,4,0.8,7,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edff_misf; est,True,False
+random,dag12,8,0.2,2,4,4,4,misf,misf,misf,True,True
+random,dag12,8,0.2,7,4,4,4,misf,misf,misf,True,True
+random,dag12,8,0.4,2,3,3,3,edfbase; edffollow; est,edfbase; edffollow; est,edfbase; edffollow; est,True,True
+random,dag12,8,0.4,7,3,3,3,edfbase; edffollow; est,edfbase; edffollow; est,edfbase; edffollow; est,True,True
+random,dag12,8,0.6,2,3,3,3,misf,misf,misf,True,True
+random,dag12,8,0.6,7,3,3,3,misf,misf,misf,True,True
+random,dag12,8,0.8,2,3,3,3,misf,misf,misf,True,True
+random,dag12,8,0.8,7,3,3,3,misf,misf,misf,True,True
+random,dag12,16,0.2,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+random,dag12,16,0.2,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+random,dag12,16,0.4,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,True,True
+random,dag12,16,0.4,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,edfb_misf; edfbase; edff_misf; edffollow; est; misf,True,True
+random,dag12,16,0.6,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+random,dag12,16,0.6,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+random,dag12,16,0.8,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+random,dag12,16,0.8,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+random,dag28,4,0.2,2,3,3,3,edff_misf,edff_misf,edff_misf,True,True
+random,dag28,4,0.2,7,3,3,3,edff_misf,edff_misf,edff_misf,True,True
+random,dag28,4,0.4,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,4,0.4,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,4,0.6,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,4,0.6,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,4,0.8,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,4,0.8,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,8,0.2,2,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfbase; eft,True,False
+random,dag28,8,0.2,7,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfbase; eft,True,False
+random,dag28,8,0.4,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,8,0.4,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,8,0.6,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,8,0.6,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,8,0.8,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,8,0.8,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,16,0.2,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+random,dag28,16,0.2,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+random,dag28,16,0.4,2,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edff_misf; est; misf,True,False
+random,dag28,16,0.4,7,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edff_misf; est; misf,True,False
+random,dag28,16,0.6,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,16,0.6,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,16,0.8,2,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag28,16,0.8,7,2,2,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,True,True
+random,dag3,4,0.2,2,3,3,4,misf,misf,misf,True,True
+random,dag3,4,0.2,7,3,3,4,misf,misf,misf,True,True
+random,dag3,4,0.4,2,3,3,3,edfbase; edffollow; est,edfbase; edffollow; est,edfbase; edffollow; est,True,True
+random,dag3,4,0.4,7,3,3,3,edfbase; edffollow; est,edfbase; edffollow; est,edfbase; edffollow; est,True,True
+random,dag3,4,0.6,2,3,3,3,edfbase; edffollow; est,edfbase; edffollow; est,edfbase; edffollow; est,True,True
+random,dag3,4,0.6,7,3,3,3,edfbase; edffollow; est,edfbase; edffollow; est,edfbase; edffollow; est,True,True
+random,dag3,4,0.8,2,3,3,3,edfbase; edffollow; est,edfbase; edffollow; est,edfbase; edffollow; est,True,True
+random,dag3,4,0.8,7,3,3,3,edfbase; edffollow; est,edfbase; edffollow; est,edfbase; edffollow; est,True,True
+random,dag3,8,0.2,2,3,3,3,edfbase; edffollow; est,edfbase; edffollow; est,edfbase; edffollow; est,True,True
+random,dag3,8,0.2,7,3,3,3,edfbase; edffollow; est,edfbase; edffollow; est,edfbase; edffollow; est,True,True
+random,dag3,8,0.4,2,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfbase; edffollow,True,False
+random,dag3,8,0.4,7,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfbase; edffollow,True,False
+random,dag3,8,0.6,2,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfbase; edffollow,True,False
+random,dag3,8,0.6,7,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfbase; edffollow,True,False
+random,dag3,8,0.8,2,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfbase; edffollow,True,False
+random,dag3,8,0.8,7,1,1,2,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfbase; edffollow,True,False
+random,dag3,16,0.2,2,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+random,dag3,16,0.2,7,1,1,1,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,edfb_misf; edfbase; edff_misf; edffollow; eft; est; misf,True,True
+random,dag3,16,0.4,2,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft,True,False
+random,dag3,16,0.4,7,2,2,3,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft; est,edfb_misf; edfbase; edff_misf; edffollow; eft,True,False
+random,dag3,16,0.6,2,3,3,5,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,edfb_misf; edff_misf,True,False
+random,dag3,16,0.6,7,3,3,5,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,edfb_misf; edff_misf,True,False
+random,dag3,16,0.8,2,3,3,5,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,edfb_misf; edff_misf,True,False
+random,dag3,16,0.8,7,3,3,5,edfb_misf; edff_misf; est,edfb_misf; edff_misf; est,edfb_misf; edff_misf,True,False
